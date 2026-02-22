@@ -76,7 +76,6 @@ test.describe('Smoke tests', () => {
             Authorization: `Bearer ${token}`,
         },
     });
-    // expect(updateResponse.ok(), 'Failed to update project').toBeTruthy();
  });
 
  test('should get all projects', async ({ request }) => {
