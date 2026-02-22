@@ -1,8 +1,8 @@
 // tests/bugfixes.test.js
 const request = require('supertest');
 const { expect } = require('chai');
-const app = require('../app');
-const db = require('../models');
+const app = require('../../app');
+const db = require('../../models');
 const bcrypt = require('bcryptjs');
 
 let employeeToken;

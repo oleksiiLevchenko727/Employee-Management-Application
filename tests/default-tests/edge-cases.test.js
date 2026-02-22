@@ -1,10 +1,10 @@
 // tests/edge-cases.test.js
 const request = require('supertest');
 const { expect } = require('chai');
-const app = require('../app');
-const db = require('../models');
+const app = require('../../app');
+const db = require('../../models');
 const jwt = require('jsonwebtoken');
-const config = require('../config/appConfig');
+const config = require('../../config/appConfig');
 
 let employeeToken;
 let adminToken;
